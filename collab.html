@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collaborate – Gondia Gang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+
+<header class="gg-header" id="header">
+    <nav class="navbar navbar-expand-lg w-100 px-4 px-lg-5">
+        <a class="navbar-brand gg-logo" href="index.html">
+            <span class="logo-text">GONDIA<span class="accent">GANG</span></span>
+            <span class="logo-fire">🔥</span>
+        </a>
+        <button class="navbar-toggler" type="button" id="menuToggle" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="content.html">Content</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link active" href="collab.html">Collaborate</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn gg-btn-primary" href="collab.html">Work With Us</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <div class="hero-badge animate-fade-up" style="--delay:0.1s">
+            <span class="badge-dot"></span> Business Promotions
+        </div>
+        <h1 class="page-hero-title animate-fade-up" style="--delay:0.2s">
+            Grow Your <span class="accent">Business</span> With Us 💼
+        </h1>
+        <p class="hero-sub animate-fade-up" style="--delay:0.3s">
+            Reach 1.25 Lakh+ Gondia locals. Real audience. Real results. 🔥
+        </p>
+    </div>
+</section>
+
+<!-- Why Promo Stats -->
+<section class="section-dark">
+    <div class="container">
+        <div class="promo-stats-bar scroll-reveal">
+            <div class="promo-stat">
+                <span class="ps-num">1.25L+</span>
+                <span class="ps-label">Followers</span>
+            </div>
+            <div class="promo-stat-div"></div>
+            <div class="promo-stat">
+                <span class="ps-num">5M+</span>
+                <span class="ps-label">Monthly Reach</span>
+            </div>
+            <div class="promo-stat-div"></div>
+            <div class="promo-stat">
+                <span class="ps-num">90%</span>
+                <span class="ps-label">Gondia-Based Audience</span>
+            </div>
+            <div class="promo-stat-div"></div>
+            <div class="promo-stat">
+                <span class="ps-num">50+</span>
+                <span class="ps-label">Brands Promoted</span>
+            </div>
+        </div>
+
+        <!-- Packages -->
+        <div class="section-header text-center mt-5">
+            <span class="section-tag">Choose Your Plan</span>
+            <h2 class="section-title">Promotion <span class="accent">Packages</span> 💼</h2>
+            <p class="section-sub">Transparent pricing. No hidden fees. WhatsApp for custom deals.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Story Package -->
+            <div class="col-lg-4 col-md-6 scroll-reveal" style="--delay:0s">
+                <div class="promo-package">
+                    <div class="package-icon">📸</div>
+                    <div class="package-name">Story Promo</div>
+                    <div class="package-price">₹499</div>
+                    <ul class="package-features">
+                        <li>1 Instagram Story</li>
+                        <li>24-hour visibility</li>
+                        <li>Swipe-up link (if eligible)</li>
+                        <li>50K–80K story views</li>
+                        <li>Basic caption writing</li>
+                    </ul>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi!%20I'm%20interested%20in%20Story%20Promo%20package%20-%20₹499" class="btn gg-btn-outline w-100" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i> Book Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- Reel Package -->
+            <div class="col-lg-4 col-md-6 scroll-reveal" style="--delay:0.15s">
+                <div class="promo-package featured-package">
+                    <div class="featured-star">⭐ Most Popular</div>
+                    <div class="package-icon">🎬</div>
+                    <div class="package-name">Reel Promo</div>
+                    <div class="package-price">₹1,499</div>
+                    <ul class="package-features">
+                        <li>Dedicated Reel creation</li>
+                        <li>Script + filming + editing</li>
+                        <li>500K+ potential reach</li>
+                        <li>Instagram + WhatsApp share</li>
+                        <li>Premium creative caption</li>
+                        <li>Performance analytics</li>
+                    </ul>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi!%20I'm%20interested%20in%20Reel%20Promo%20package%20-%20₹1499" class="btn gg-btn-primary w-100" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i> Book Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- Gang Package -->
+            <div class="col-lg-4 col-md-6 scroll-reveal" style="--delay:0.3s">
+                <div class="promo-package">
+                    <div class="package-icon">🔥</div>
+                    <div class="package-name">Gang Pack</div>
+                    <div class="package-price">₹2,999</div>
+                    <ul class="package-features">
+                        <li>1 Story + 1 Reel</li>
+                        <li>Meme featuring your brand</li>
+                        <li>1M+ combined reach</li>
+                        <li>WhatsApp status share</li>
+                        <li>7-day visibility campaign</li>
+                        <li>Full creative team support</li>
+                        <li>Detailed analytics report</li>
+                    </ul>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi!%20I'm%20interested%20in%20Gang%20Pack%20-%20₹2999" class="btn gg-btn-outline w-100" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i> Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <p class="text-center mt-4" style="color:rgba(255,255,255,0.5);font-size:0.85rem">
+            💡 Need a custom package? <a href="https://wa.me/91XXXXXXXXXX" target="_blank" style="color:var(--saffron)">WhatsApp us</a> — we'll build a plan that fits your budget.
+        </p>
+    </div>
+</section>
+
+<!-- Contact Form -->
+<section class="section-light">
+    <div class="container">
+        <div class="row g-5 align-items-center justify-content-center">
+            <div class="col-lg-5 scroll-reveal">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title mt-2">Let's <span class="accent">Collaborate</span> 🤝</h2>
+                <p style="color:rgba(255,255,255,0.6);line-height:1.8;margin:1rem 0 2rem">
+                    Fill this form and we'll get back to you within 2 hours. Or skip the form and hit us up on WhatsApp directly! 😎
+                </p>
+                <div class="collab-quick-links">
+                    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="quick-link-card">
+                        <i class="fab fa-whatsapp" style="color:#25d366;font-size:1.5rem"></i>
+                        <div>
+                            <div style="font-family:var(--font-heading);font-weight:700">WhatsApp (Fastest 🚀)</div>
+                            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5)">+91 XXXXX XXXXX</div>
+                        </div>
+                    </a>
+                    <a href="mailto:gondia.gang@gmail.com" class="quick-link-card">
+                        <i class="fas fa-envelope" style="color:var(--saffron);font-size:1.5rem"></i>
+                        <div>
+                            <div style="font-family:var(--font-heading);font-weight:700">Email Us</div>
+                            <div style="font-size:0.8rem;color:rgba(255,255,255,0.5)">gondia.gang@gmail.com</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 scroll-reveal" style="--delay:0.2s">
+                <form id="collab-form" class="collab-form-box" action="contact.php" method="POST">
+                    <input type="hidden" name="form_type" value="collab">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label class="form-label-gg">Your Name *</label>
+                            <input type="text" name="name" class="gg-input" placeholder="Rahul Sharma" required>
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label-gg">WhatsApp Number *</label>
+                            <input type="tel" name="phone" class="gg-input" placeholder="+91 98765 43210" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label-gg">Business Name *</label>
+                            <input type="text" name="business" class="gg-input" placeholder="My Shop / Brand Name" required>
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label-gg">Package *</label>
+                            <select name="package" class="gg-input" required>
+                                <option value="" disabled selected>Select Package</option>
+                                <option value="story">📸 Story Promo – ₹499</option>
+                                <option value="reel">🎬 Reel Promo – ₹1,499</option>
+                                <option value="gang">🔥 Gang Pack – ₹2,999</option>
+                                <option value="custom">💬 Custom Package</option>
+                            </select>
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label-gg">Budget Range</label>
+                            <select name="budget" class="gg-input">
+                                <option value="" disabled selected>Your Budget</option>
+                                <option>Under ₹500</option>
+                                <option>₹500 – ₹1,500</option>
+                                <option>₹1,500 – ₹3,000</option>
+                                <option>₹3,000+</option>
+                            </select>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label-gg">Message / Requirements</label>
+                            <textarea name="message" class="gg-input" rows="4" placeholder="Tell us about your business, what you want to promote, any specific ideas..."></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn gg-btn-primary w-100 py-3" style="font-size:1rem">
+                                <i class="fas fa-paper-plane me-2"></i> Send Inquiry
+                            </button>
+                            <p class="text-center mt-2" style="font-size:0.8rem;color:rgba(255,255,255,0.4)">Or directly WhatsApp us for instant reply</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section-dark">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag">Happy Clients</span>
+            <h2 class="section-title">They <span class="accent">Trusted</span> Us ❤️</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4 scroll-reveal" style="--delay:0s">
+                <div class="testimonial-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Gondia Gang promoted our new shop and we got 50+ walk-ins in 2 days! Literally the best investment we made."</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">RS</div>
+                        <div>
+                            <strong>Rahul S.</strong>
+                            <span>Rahul Electronics, Gondia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 scroll-reveal" style="--delay:0.15s">
+                <div class="testimonial-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Our reel got 2 lakh views! Never thought a local page could give such reach. Gondia Gang is real deal. 🔥"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">PK</div>
+                        <div>
+                            <strong>Priya K.</strong>
+                            <span>Priya Fashion Store, Gondia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 scroll-reveal" style="--delay:0.3s">
+                <div class="testimonial-card">
+                    <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Bhai, reasonable rate mein itna reach kahan milega? Gondia Gang ne hamara business badal diya!"</p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">AM</div>
+                        <div>
+                            <strong>Arjun M.</strong>
+                            <span>AM Cafe & Snacks, Gondia</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="gg-footer">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><span class="logo-text">GONDIA<span class="accent">GANG</span></span> 🔥</div>
+                <p class="footer-desc">Gondia's #1 local content creator community.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-6">
+                <h6 class="footer-heading">Pages</h6>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="collab.html">Collaborate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <h6 class="footer-heading">Contact</h6>
+                <div class="footer-contact-info">
+                    <p><i class="fas fa-map-marker-alt" style="color:var(--saffron)"></i> Gondia, Maharashtra 441601</p>
+                    <p><i class="fab fa-whatsapp" style="color:#25d366"></i> +91 XXXXX XXXXX</p>
+                    <p><i class="fas fa-envelope" style="color:var(--saffron)"></i> gondia.gang@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span class="accent">Gondia Gang</span>. All Rights Reserved. Made with 🔥 in Gondia.</p>
+            <a href="#header" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="dark-toggle" title="Toggle theme"><i class="fas fa-moon"></i></a>
+
+<style>
+.promo-stats-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background: rgba(255,107,0,0.06);
+    border: 1px solid rgba(255,107,0,0.2);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.promo-stat { text-align: center; }
+.ps-num {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    color: var(--saffron);
+    letter-spacing: 1px;
+}
+.ps-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.promo-stat-div { width: 1px; height: 50px; background: rgba(255,107,0,0.2); }
+
+@media (max-width: 576px) {
+    .promo-stat-div { display: none; }
+    .promo-stats-bar { gap: 1rem; }
+}
+
+.collab-quick-links { display: flex; flex-direction: column; gap: 12px; }
+.quick-link-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: var(--dark-2);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: var(--white);
+    transition: all 0.3s;
+}
+.quick-link-card:hover { border-color: var(--saffron); color: var(--white); transform: translateX(4px); }
+
+.collab-form-box {
+    background: var(--dark-1);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.form-label-gg {
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 6px;
+    display: block;
+}
+
+.testimonial-card {
+    background: var(--dark-2);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    height: 100%;
+    transition: all 0.3s;
+}
+.testimonial-card:hover { border-color: var(--saffron); }
+.testi-stars { font-size: 1rem; margin-bottom: 1rem; }
+.testimonial-card p { color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.7; margin-bottom: 1.5rem; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--saffron), var(--saffron-dark));
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--black);
+    flex-shrink: 0;
+}
+.testi-author strong { display: block; font-family: var(--font-heading); font-size: 0.9rem; }
+.testi-author span { display: block; font-size: 0.75rem; color: rgba(255,255,255,0.4); }
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

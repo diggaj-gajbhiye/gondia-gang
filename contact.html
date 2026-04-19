@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Gondia Gang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+
+<header class="gg-header" id="header">
+    <nav class="navbar navbar-expand-lg w-100 px-4 px-lg-5">
+        <a class="navbar-brand gg-logo" href="index.html">
+            <span class="logo-text">GONDIA<span class="accent">GANG</span></span>
+            <span class="logo-fire">🔥</span>
+        </a>
+        <button class="navbar-toggler" type="button" id="menuToggle" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="content.html">Content</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="collab.html">Collaborate</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link active" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn gg-btn-primary" href="collab.html">Work With Us</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <div class="hero-badge animate-fade-up" style="--delay:0.1s">
+            <span class="badge-dot"></span> Get In Touch
+        </div>
+        <h1 class="page-hero-title animate-fade-up" style="--delay:0.2s">
+            Hit Us Up <span class="accent">Anytime</span> 📱
+        </h1>
+        <p class="hero-sub animate-fade-up" style="--delay:0.3s">
+            We're always online — WhatsApp is the fastest way to reach us!
+        </p>
+    </div>
+</section>
+
+<section class="section-dark">
+    <div class="container">
+        <div class="row g-5">
+
+            <!-- Contact Info Cards -->
+            <div class="col-lg-5">
+                <div class="scroll-reveal">
+                    <span class="section-tag">Our Contact Info</span>
+                    <h2 class="section-title mt-2">Let's <span class="accent">Talk</span> 🔥</h2>
+                    <p style="color:rgba(255,255,255,0.6);margin:1rem 0 2rem;line-height:1.8">
+                        Have a question, want to collaborate, or just wanna say hi? We'd love to hear from you!
+                    </p>
+                </div>
+
+                <div class="contact-cards scroll-reveal" style="--delay:0.1s">
+                    <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="contact-info-card primary-card">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h5>WhatsApp (Fastest 🚀)</h5>
+                            <p>+91 XXXXX XXXXX</p>
+                            <span class="contact-badge">Usually replies in &lt; 1 hr</span>
+                        </div>
+                        <i class="fas fa-arrow-right ms-auto" style="color:var(--saffron)"></i>
+                    </a>
+
+                    <a href="mailto:gondia.gang@gmail.com" class="contact-info-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h5>Email Us</h5>
+                            <p>gondia.gang@gmail.com</p>
+                            <span class="contact-badge">Replies within 24 hrs</span>
+                        </div>
+                    </a>
+
+                    <a href="https://instagram.com/gondia_gang_official" target="_blank" class="contact-info-card">
+                        <div class="contact-card-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h5>Instagram DM</h5>
+                            <p>@gondia_gang_official</p>
+                            <span class="contact-badge">For collabs & shoutouts</span>
+                        </div>
+                    </a>
+
+                    <div class="contact-info-card no-hover">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-card-text">
+                            <h5>Location</h5>
+                            <p>Gondia, Maharashtra — 441601</p>
+                            <span class="contact-badge">🏙️ Proudly Local</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="scroll-reveal mt-4" style="--delay:0.2s">
+                    <h6 style="font-family:var(--font-heading);font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:12px">📍 Find Us</h6>
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d59749.64547048!2d80.17108355!3d21.46221255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a2bfbfa89f6c8ab%3A0x36f4f6fe6e61e4a!2sGondia%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Gondia Map"
+                            style="border:0">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7 scroll-reveal" style="--delay:0.2s">
+                <div class="collab-form-box">
+                    <h3 style="font-family:var(--font-display);letter-spacing:2px;margin-bottom:0.5rem">Send Us a <span class="accent">Message</span></h3>
+                    <p style="color:rgba(255,255,255,0.5);font-size:0.85rem;margin-bottom:1.5rem">Fill this form and we'll get back to you as soon as possible!</p>
+
+                    <form id="collab-form" action="contact.php" method="POST">
+                        <input type="hidden" name="form_type" value="contact">
+                        <div class="row g-3">
+                            <div class="col-sm-6">
+                                <label class="form-label-gg">Your Name *</label>
+                                <input type="text" name="name" class="gg-input" placeholder="Rahul Sharma" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label-gg">WhatsApp Number *</label>
+                                <input type="tel" name="phone" class="gg-input" placeholder="+91 98765 43210" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label-gg">Email Address</label>
+                                <input type="email" name="email" class="gg-input" placeholder="rahul@example.com">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label-gg">Subject *</label>
+                                <select name="subject" class="gg-input" required>
+                                    <option value="" disabled selected>What's it about?</option>
+                                    <option>Business Promotion Enquiry</option>
+                                    <option>Content Collaboration</option>
+                                    <option>Meme Submission</option>
+                                    <option>General Query</option>
+                                    <option>Feedback</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label-gg">Your Message *</label>
+                                <textarea name="message" class="gg-input" rows="5" placeholder="Say whatever you want, we won't judge 😂 (unless it's boring)" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn gg-btn-primary w-100 py-3">
+                                    <i class="fas fa-paper-plane me-2"></i> Send Message 🔥
+                                </button>
+                            </div>
+                            <div class="col-12 text-center">
+                                <p style="color:rgba(255,255,255,0.35);font-size:0.8rem">or reach us instantly on</p>
+                                <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="btn gg-btn-outline py-2 px-4">
+                                    <i class="fab fa-whatsapp me-2"></i> WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="section-light">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag">Quick Answers</span>
+            <h2 class="section-title">FAQ <span class="accent">Zone</span> 🤔</h2>
+        </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="faq-list scroll-reveal">
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFAQ(this)">
+                            How much does a promotion cost? <i class="fas fa-chevron-down ms-auto"></i>
+                        </div>
+                        <div class="faq-a">Story promo starts at ₹499, Reel promo at ₹1,499, and our full Gang Pack at ₹2,999. Custom deals available on WhatsApp!</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFAQ(this)">
+                            How fast will my promotion go live? <i class="fas fa-chevron-down ms-auto"></i>
+                        </div>
+                        <div class="faq-a">Usually within 24–48 hours after confirmation and payment. For urgent promos, WhatsApp us and we'll try same-day posting!</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFAQ(this)">
+                            Can I submit a meme to be featured? <i class="fas fa-chevron-down ms-auto"></i>
+                        </div>
+                        <div class="faq-a">Absolutely! Send your meme via WhatsApp. If it's 🔥 enough, it gets featured with a credit. Keep it original and Gondia-flavored!</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q" onclick="toggleFAQ(this)">
+                            What payment methods do you accept? <i class="fas fa-chevron-down ms-auto"></i>
+                        </div>
+                        <div class="faq-a">We accept UPI (GPay, PhonePe, Paytm), bank transfer, and cash for Gondia locals. Payment happens after campaign confirmation.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="gg-footer">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><span class="logo-text">GONDIA<span class="accent">GANG</span></span> 🔥</div>
+                <p class="footer-desc">Gondia's #1 local content creator community. Making Gondia famous, one meme at a time.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-6">
+                <h6 class="footer-heading">Pages</h6>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="collab.html">Collaborate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <h6 class="footer-heading">Contact</h6>
+                <div class="footer-contact-info">
+                    <p><i class="fas fa-map-marker-alt" style="color:var(--saffron)"></i> Gondia, Maharashtra 441601</p>
+                    <p><i class="fab fa-whatsapp" style="color:#25d366"></i> +91 XXXXX XXXXX</p>
+                    <p><i class="fas fa-envelope" style="color:var(--saffron)"></i> gondia.gang@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span class="accent">Gondia Gang</span>. All Rights Reserved. Made with 🔥 in Gondia.</p>
+            <a href="#header" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="dark-toggle" title="Toggle theme"><i class="fas fa-moon"></i></a>
+
+<style>
+.contact-cards { display: flex; flex-direction: column; gap: 12px; }
+.contact-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--dark-2);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    text-decoration: none;
+    color: var(--white);
+    transition: all 0.3s;
+}
+.contact-info-card:not(.no-hover):hover {
+    border-color: var(--saffron);
+    transform: translateX(4px);
+    color: var(--white);
+}
+.primary-card { border-color: rgba(37,211,102,0.3); }
+.primary-card:hover { border-color: #25d366; }
+
+.contact-card-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    background: rgba(255,107,0,0.1);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    color: var(--saffron);
+    flex-shrink: 0;
+}
+
+.primary-card .contact-card-icon { background: rgba(37,211,102,0.1); color: #25d366; }
+
+.contact-card-text h5 { font-family: var(--font-heading); font-size: 1rem; font-weight: 700; margin: 0 0 2px; }
+.contact-card-text p { color: rgba(255,255,255,0.6); font-size: 0.85rem; margin: 0 0 4px; }
+.contact-badge { font-size: 0.7rem; color: var(--saffron); font-family: var(--font-heading); font-weight: 600; }
+.primary-card .contact-badge { color: #25d366; }
+
+.collab-form-box {
+    background: var(--dark-1);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.form-label-gg {
+    font-family: var(--font-heading);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 10px; }
+.faq-item {
+    background: var(--dark-1);
+    border: 1px solid rgba(255,107,0,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.faq-q {
+    display: flex;
+    align-items: center;
+    padding: 1.2rem 1.4rem;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+.faq-q:hover { color: var(--saffron); }
+.faq-q i { transition: transform 0.3s; }
+.faq-q.open { color: var(--saffron); }
+.faq-q.open i { transform: rotate(180deg); }
+.faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s;
+    padding: 0 1.4rem;
+    color: rgba(255,255,255,0.6);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+.faq-a.open {
+    max-height: 200px;
+    padding: 0 1.4rem 1.2rem;
+}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script>
+function toggleFAQ(el) {
+    const answer = el.nextElementSibling;
+    const isOpen = el.classList.contains('open');
+    document.querySelectorAll('.faq-q').forEach(q => { q.classList.remove('open'); q.nextElementSibling.classList.remove('open'); });
+    if (!isOpen) { el.classList.add('open'); answer.classList.add('open'); }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gondia Gang – Making Gondia Famous 😎🔥</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particle Canvas -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- Navbar -->
+<header class="gg-header" id="header">
+    <nav class="navbar navbar-expand-lg w-100 px-4 px-lg-5">
+        <a class="navbar-brand gg-logo" href="index.html">
+            <span class="logo-text">GONDIA<span class="accent">GANG</span></span>
+            <span class="logo-fire">🔥</span>
+        </a>
+        <button class="navbar-toggler" type="button" id="menuToggle">
+            <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link gg-nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="content.html">Content</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="collab.html">Collaborate</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn gg-btn-primary" href="collab.html">Work With Us</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero-section" id="home">
+    <div class="hero-bg-text">GONDIA</div>
+    <div class="container h-100">
+        <div class="row h-100 align-items-center">
+            <div class="col-lg-7">
+                <div class="hero-badge animate-fade-up" style="--delay:0.1s">
+                    <span class="badge-dot"></span> Live & Trending in Gondia
+                </div>
+                <h1 class="hero-title animate-fade-up" style="--delay:0.2s">
+                    Making<br>
+                    <span class="title-outline">Gondia</span><br>
+                    <span class="title-saffron">Famous</span> <span class="title-emoji">😎🔥</span>
+                </h1>
+                <p class="hero-sub animate-fade-up" style="--delay:0.4s">
+                    Gondia's #1 meme page & local content creators. We're out here putting Gondia on the map — one reel at a time.
+                </p>
+                <div class="hero-btns animate-fade-up" style="--delay:0.5s">
+                    <a href="content.html" class="btn gg-btn-primary me-3">See Our Content</a>
+                    <a href="collab.html" class="btn gg-btn-outline">Collab With Us</a>
+                </div>
+                <!-- Stats -->
+                <div class="hero-stats animate-fade-up" style="--delay:0.7s">
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="125000">0</span><span class="stat-k">K+</span>
+                        <span class="stat-label">Followers</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="850">0</span><span class="stat-k">+</span>
+                        <span class="stat-label">Posts</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="5">0</span><span class="stat-k">M+</span>
+                        <span class="stat-label">Reach / Month</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-5 d-none d-lg-flex justify-content-center">
+                <div class="hero-phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="reel-preview">
+                                <div class="reel-slide active">
+                                    <div class="reel-bg reel-1"></div>
+                                    <div class="reel-text">Gondia Ka Sher 🦁</div>
+                                </div>
+                                <div class="reel-slide">
+                                    <div class="reel-bg reel-2"></div>
+                                    <div class="reel-text">Trending Vibes 🔥</div>
+                                </div>
+                                <div class="reel-slide">
+                                    <div class="reel-bg reel-3"></div>
+                                    <div class="reel-text">Local Memes 😂</div>
+                                </div>
+                            </div>
+                            <div class="reel-sidebar">
+                                <div class="reel-icon"><i class="fas fa-heart"></i><span>24K</span></div>
+                                <div class="reel-icon"><i class="fas fa-comment"></i><span>1.2K</span></div>
+                                <div class="reel-icon"><i class="fas fa-share"></i><span>890</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-glow"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Social Pill -->
+    <div class="social-pill animate-fade-up" style="--delay:0.9s">
+        <a href="#" class="social-icon-btn"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon-btn"><i class="fab fa-youtube"></i></a>
+        <a href="#" class="social-icon-btn whatsapp-btn"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+    </div>
+</section>
+
+<!-- Trending Bar -->
+<div class="trending-bar">
+    <div class="trending-label">🔥 TRENDING</div>
+    <div class="trending-ticker">
+        <div class="ticker-track">
+            <span>Gondia Reel Viral 🎬</span>
+            <span>•</span>
+            <span>Meme of the Week 😂</span>
+            <span>•</span>
+            <span>New Promo Packages OUT! 💼</span>
+            <span>•</span>
+            <span>Gondia Vibes Only ❤️🧡</span>
+            <span>•</span>
+            <span>1 Lakh Followers Celebration 🎉</span>
+            <span>•</span>
+            <span>Gondia Reel Viral 🎬</span>
+            <span>•</span>
+            <span>Meme of the Week 😂</span>
+            <span>•</span>
+            <span>New Promo Packages OUT! 💼</span>
+            <span>•</span>
+            <span>Gondia Vibes Only ❤️🧡</span>
+            <span>•</span>
+            <span>1 Lakh Followers Celebration 🎉</span>
+        </div>
+    </div>
+</div>
+
+<!-- Meme of the Day -->
+<section class="meme-day-section section-dark">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag">Fresh Drop</span>
+            <h2 class="section-title">Meme of the <span class="accent">Day</span> 😂</h2>
+        </div>
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="meme-card-big scroll-reveal">
+                    <div class="meme-header-bar">
+                        <div class="meme-avatar">GG</div>
+                        <div class="meme-meta">
+                            <span class="meme-user">gondia_gang_official</span>
+                            <span class="meme-time">2 hours ago</span>
+                        </div>
+                        <i class="fab fa-instagram ms-auto" style="color: var(--saffron)"></i>
+                    </div>
+                    <div class="meme-img-area">
+                        <div class="meme-placeholder">
+                            <div class="meme-inner-text">
+                                <div class="meme-top-text">When someone says</div>
+                                <div class="meme-highlight">"Gondia mein kuch nahi hota"</div>
+                                <div class="meme-bottom-text">Our Gang: 😤🔥</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="meme-footer-bar">
+                        <span><i class="fas fa-heart" style="color:#ff4d6d"></i> 14.2K</span>
+                        <span><i class="fas fa-comment" style="color:var(--saffron)"></i> 423</span>
+                        <span><i class="fas fa-share" style="color:#fff"></i> 1.1K</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="meme-day-info scroll-reveal">
+                    <h3>We Create.<br>You <span class="accent">Relate.</span></h3>
+                    <p>Every day, we drop fresh memes that hit different — 100% Gondia-flavored content that makes our city proud and our followers cry-laugh. 😂❤️</p>
+                    <div class="mini-stats-row">
+                        <div class="mini-stat">
+                            <span class="mini-stat-num">50+</span>
+                            <span>Posts/month</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-stat-num">98%</span>
+                            <span>Local Content</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-stat-num">24/7</span>
+                            <span>Always Active</span>
+                        </div>
+                    </div>
+                    <a href="content.html" class="btn gg-btn-primary mt-3">View All Content →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reels Showcase -->
+<section class="reels-section section-light">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag">Viral Hits</span>
+            <h2 class="section-title">Our <span class="accent">Reels</span> 🎬</h2>
+            <p class="section-sub">The content Gondia can't stop watching</p>
+        </div>
+        <div class="reels-grid">
+            <div class="reel-card scroll-reveal" style="--delay:0s">
+                <div class="reel-thumb reel-thumb-1">
+                    <div class="reel-play-btn"><i class="fas fa-play"></i></div>
+                    <div class="reel-overlay-text">Gondia Street Food Tour 🍜</div>
+                    <div class="reel-views"><i class="fas fa-eye"></i> 1.2M</div>
+                </div>
+            </div>
+            <div class="reel-card scroll-reveal" style="--delay:0.1s">
+                <div class="reel-thumb reel-thumb-2">
+                    <div class="reel-play-btn"><i class="fas fa-play"></i></div>
+                    <div class="reel-overlay-text">Gondia Meme Compilation 😂</div>
+                    <div class="reel-views"><i class="fas fa-eye"></i> 890K</div>
+                </div>
+            </div>
+            <div class="reel-card scroll-reveal featured-reel" style="--delay:0.2s">
+                <div class="reel-thumb reel-thumb-3">
+                    <div class="featured-badge">🔥 VIRAL</div>
+                    <div class="reel-play-btn"><i class="fas fa-play"></i></div>
+                    <div class="reel-overlay-text">Gondia ka Scene 🎯</div>
+                    <div class="reel-views"><i class="fas fa-eye"></i> 3.5M</div>
+                </div>
+            </div>
+            <div class="reel-card scroll-reveal" style="--delay:0.3s">
+                <div class="reel-thumb reel-thumb-4">
+                    <div class="reel-play-btn"><i class="fas fa-play"></i></div>
+                    <div class="reel-overlay-text">Local News & Vibes 📰</div>
+                    <div class="reel-views"><i class="fas fa-eye"></i> 650K</div>
+                </div>
+            </div>
+            <div class="reel-card scroll-reveal" style="--delay:0.4s">
+                <div class="reel-thumb reel-thumb-5">
+                    <div class="reel-play-btn"><i class="fas fa-play"></i></div>
+                    <div class="reel-overlay-text">Gondia Talent Show 🌟</div>
+                    <div class="reel-views"><i class="fas fa-eye"></i> 780K</div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5">
+            <a href="content.html" class="btn gg-btn-outline">See All Content →</a>
+        </div>
+    </div>
+</section>
+
+<!-- Why Work With Us -->
+<section class="why-section section-dark">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag">For Businesses</span>
+            <h2 class="section-title">Why <span class="accent">Promote</span> With Us? 💼</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4 scroll-reveal" style="--delay:0s">
+                <div class="why-card">
+                    <div class="why-icon">🎯</div>
+                    <h4>Hyper Local Reach</h4>
+                    <p>Our audience is 90% Gondia-based — your ad hits exactly who you want to target in Gondia & nearby areas.</p>
+                </div>
+            </div>
+            <div class="col-md-4 scroll-reveal" style="--delay:0.15s">
+                <div class="why-card why-card-featured">
+                    <div class="why-icon">🔥</div>
+                    <h4>Viral-Ready Content</h4>
+                    <p>We don't just post — we create reels and memes that people actually share. Your brand goes viral.</p>
+                    <div class="featured-star">⭐ Most Popular</div>
+                </div>
+            </div>
+            <div class="col-md-4 scroll-reveal" style="--delay:0.3s">
+                <div class="why-card">
+                    <div class="why-icon">💰</div>
+                    <h4>Affordable Packages</h4>
+                    <p>Reach 1 lakh+ people without burning your budget. We have packages for every business size.</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5">
+            <a href="collab.html" class="btn gg-btn-primary btn-lg">View Our Packages 💼</a>
+        </div>
+    </div>
+</section>
+
+<!-- Gondia Vibes Live -->
+<section class="vibes-section section-light">
+    <div class="container">
+        <div class="section-header text-center">
+            <span class="section-tag live-tag"><span class="live-dot"></span> LIVE</span>
+            <h2 class="section-title">Gondia <span class="accent">Vibes</span> Live 🌆</h2>
+            <p class="section-sub">Real-time pulse of what's happening in Gondia</p>
+        </div>
+        <div class="vibes-grid">
+            <div class="vibe-card scroll-reveal" style="--delay:0s">
+                <div class="vibe-tag">🔥 Trending</div>
+                <p>"Gondia railway station flyover ka kaam kab complete hoga? 😅"</p>
+                <div class="vibe-footer">
+                    <span>2.3K reactions</span>
+                    <span class="vibe-time">Just now</span>
+                </div>
+            </div>
+            <div class="vibe-card scroll-reveal" style="--delay:0.1s">
+                <div class="vibe-tag">😂 Meme Drop</div>
+                <p>"Gondia ka bhaiya vs Nagpur ka bhaiya 🤝 — same same but different!"</p>
+                <div class="vibe-footer">
+                    <span>5.1K reactions</span>
+                    <span class="vibe-time">15 min ago</span>
+                </div>
+            </div>
+            <div class="vibe-card scroll-reveal" style="--delay:0.2s">
+                <div class="vibe-tag">📰 Local</div>
+                <p>"New dhaba opens near Gondia College road — rating 10/10 by Gondia Gang 🍛🔥"</p>
+                <div class="vibe-footer">
+                    <span>1.8K reactions</span>
+                    <span class="vibe-time">1 hr ago</span>
+                </div>
+            </div>
+            <div class="vibe-card scroll-reveal" style="--delay:0.3s">
+                <div class="vibe-tag">🌟 Spotlight</div>
+                <p>"Gondia ka talent — 16 saal ka ladka national cricket team mein selected! 🏏💪"</p>
+                <div class="vibe-footer">
+                    <span>8.9K reactions</span>
+                    <span class="vibe-time">3 hr ago</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Submit Meme CTA -->
+<section class="submit-meme-section">
+    <div class="container">
+        <div class="submit-cta scroll-reveal">
+            <div class="cta-content">
+                <h2>Got a <span class="accent">Fire Meme?</span> 🔥</h2>
+                <p>Submit your meme and get featured on Gondia Gang! Winners get a shoutout + feature.</p>
+            </div>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Bhai%20mera%20meme%20feature%20kar%20de%20😂🔥" class="btn gg-btn-primary btn-lg" target="_blank">
+                <i class="fab fa-whatsapp me-2"></i> Submit Your Meme
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="gg-footer">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+                <div class="footer-brand">
+                    <span class="logo-text">GONDIA<span class="accent">GANG</span></span> 🔥
+                </div>
+                <p class="footer-desc">Gondia's #1 local content creator community. Making Gondia famous, one meme at a time.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-6">
+                <h6 class="footer-heading">Pages</h6>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="collab.html">Collaborate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-6">
+                <h6 class="footer-heading">Services</h6>
+                <ul class="footer-links">
+                    <li><a href="collab.html">Instagram Story Promo</a></li>
+                    <li><a href="collab.html">Reel Promotions</a></li>
+                    <li><a href="collab.html">Meme Marketing</a></li>
+                    <li><a href="collab.html">Brand Shoutouts</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3">
+                <h6 class="footer-heading">Contact</h6>
+                <div class="footer-contact-info">
+                    <p><i class="fas fa-map-marker-alt" style="color:var(--saffron)"></i> Gondia, Maharashtra 441601</p>
+                    <p><i class="fab fa-whatsapp" style="color:#25d366"></i> +91 XXXXX XXXXX</p>
+                    <p><i class="fas fa-envelope" style="color:var(--saffron)"></i> gondia.gang@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span class="accent">Gondia Gang</span>. All Rights Reserved. Made with 🔥 in Gondia.</p>
+            <a href="#header" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

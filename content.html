@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content – Gondia Gang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles-canvas"></canvas>
+
+<header class="gg-header" id="header">
+    <nav class="navbar navbar-expand-lg w-100 px-4 px-lg-5">
+        <a class="navbar-brand gg-logo" href="index.html">
+            <span class="logo-text">GONDIA<span class="accent">GANG</span></span>
+            <span class="logo-fire">🔥</span>
+        </a>
+        <button class="navbar-toggler" type="button" id="menuToggle" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="fas fa-bars" id="menuIcon"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link active" href="content.html">Content</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="collab.html">Collaborate</a></li>
+                <li class="nav-item"><a class="nav-link gg-nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn gg-btn-primary" href="collab.html">Work With Us</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="container">
+        <div class="hero-badge animate-fade-up" style="--delay:0.1s">
+            <span class="badge-dot"></span> Fresh Content Daily
+        </div>
+        <h1 class="page-hero-title animate-fade-up" style="--delay:0.2s">
+            Gondia Gang <span class="accent">Content</span> 🎬
+        </h1>
+        <p class="hero-sub animate-fade-up" style="--delay:0.3s">
+            Reels, memes, local news & vibes — all in one place.
+        </p>
+    </div>
+</section>
+
+<!-- Trending Bar -->
+<div class="trending-bar">
+    <div class="trending-label">🔥 TRENDING</div>
+    <div class="trending-ticker">
+        <div class="ticker-track">
+            <span>Gondia Reel Viral 🎬</span><span>•</span>
+            <span>Meme of the Week 😂</span><span>•</span>
+            <span>Street Food Collab 🍜</span><span>•</span>
+            <span>New Drop Tonight 🌙</span><span>•</span>
+            <span>Gondia Reel Viral 🎬</span><span>•</span>
+            <span>Meme of the Week 😂</span><span>•</span>
+            <span>Street Food Collab 🍜</span><span>•</span>
+            <span>New Drop Tonight 🌙</span>
+        </div>
+    </div>
+</div>
+
+<!-- Filter + Content Grid -->
+<section class="section-dark">
+    <div class="container">
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+            <button class="filter-tab active" data-filter="all">🔥 All Content</button>
+            <button class="filter-tab" data-filter="reels">🎬 Reels</button>
+            <button class="filter-tab" data-filter="memes">😂 Memes</button>
+            <button class="filter-tab" data-filter="local">📰 Local News</button>
+            <button class="filter-tab" data-filter="trending">⚡ Trending</button>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+
+            <div class="content-item visible" data-category="reels">
+                <div class="content-thumb ct-1">
+                    <div class="content-type-badge"><i class="fas fa-play"></i> Reel</div>
+                    <div class="content-views"><i class="fas fa-eye"></i> 3.5M</div>
+                    <div class="content-play"><i class="fas fa-play"></i></div>
+                    <div class="content-overlay">
+                        <p>Gondia ka Scene 🎯</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 89K</span>
+                            <span><i class="fas fa-share"></i> 12K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-item visible" data-category="memes">
+                <div class="content-thumb ct-2">
+                    <div class="content-type-badge meme-badge">😂 Meme</div>
+                    <div class="content-meme-text">
+                        <div class="cm-top">Monday morning vibes in Gondia</div>
+                        <div class="cm-bottom">Chai + Kanda Poha = Life ☕</div>
+                    </div>
+                    <div class="content-overlay">
+                        <p>Monday Gondia Mood 😴</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 45K</span>
+                            <span><i class="fas fa-share"></i> 8.2K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-item visible" data-category="reels">
+                <div class="content-thumb ct-3">
+                    <div class="content-type-badge"><i class="fas fa-play"></i> Reel</div>
+                    <div class="content-views"><i class="fas fa-eye"></i> 1.2M</div>
+                    <div class="content-play"><i class="fas fa-play"></i></div>
+                    <div class="content-overlay">
+                        <p>Gondia Street Food Tour 🍜</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 32K</span>
+                            <span><i class="fas fa-share"></i> 5.6K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-item visible" data-category="local">
+                <div class="content-thumb ct-4">
+                    <div class="content-type-badge local-badge">📰 Local</div>
+                    <div class="content-meme-text">
+                        <div class="cm-top">Breaking</div>
+                        <div class="cm-bottom">New flyover in Gondia — update 🏗️</div>
+                    </div>
+                    <div class="content-overlay">
+                        <p>Gondia Development Update</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 18K</span>
+                            <span><i class="fas fa-share"></i> 4K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-item visible" data-category="trending">
+                <div class="content-thumb ct-5">
+                    <div class="content-type-badge trend-badge">⚡ Trending</div>
+                    <div class="content-views"><i class="fas fa-eye"></i> 890K</div>
+                    <div class="content-play"><i class="fas fa-play"></i></div>
+                    <div class="content-overlay">
+                        <p>Gondia Meme Compilation Vol.5</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 67K</span>
+                            <span><i class="fas fa-share"></i> 11K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-item visible" data-category="memes">
+                <div class="content-thumb ct-6">
+                    <div class="content-type-badge meme-badge">😂 Meme</div>
+                    <div class="content-meme-text">
+                        <div class="cm-top">When bhai says "5 min mein aata hun"</div>
+                        <div class="cm-bottom">...aur 2 ghante baad ata hai 💀</div>
+                    </div>
+                    <div class="content-overlay">
+                        <p>Gondia Classic Moment 😂</p>
+                        <div class="content-stats">
+                            <span><i class="fas fa-heart"></i> 52K</span>
+                            <span><i class="fas fa-share"></i> 9.8K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Instagram Feed Embed Section -->
+        <div class="insta-section mt-5">
+            <div class="section-header text-center mb-4">
+                <span class="section-tag"><i class="fab fa-instagram me-1"></i> Live Feed</span>
+                <h2 class="section-title mt-2">Follow Us On <span class="accent">Instagram</span></h2>
+                <p class="section-sub">Real-time content straight from our feed</p>
+            </div>
+            <div class="insta-embed-placeholder">
+                <div class="insta-placeholder-inner">
+                    <i class="fab fa-instagram" style="font-size:3rem;color:var(--saffron);margin-bottom:1rem"></i>
+                    <h4 style="font-family:var(--font-heading);font-size:1.5rem">@gondia_gang_official</h4>
+                    <p style="color:rgba(255,255,255,0.5);font-size:0.9rem;margin:1rem 0">Replace this block with your actual Instagram embed code or use a service like Behold, SnapWidget, or Elfsight to embed your live Instagram feed.</p>
+                    <a href="https://instagram.com/gondia_gang_official" target="_blank" class="btn gg-btn-primary">
+                        <i class="fab fa-instagram me-2"></i> Follow on Instagram
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="collab.html" class="btn gg-btn-outline btn-lg">🔥 Promote Your Business With Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Submit CTA -->
+<section class="submit-meme-section">
+    <div class="container">
+        <div class="submit-cta scroll-reveal">
+            <div class="cta-content">
+                <h2>Got a <span class="accent">Fire Meme?</span> 🔥</h2>
+                <p>Submit your meme and get featured on Gondia Gang! Winners get a shoutout.</p>
+            </div>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Bhai%20mera%20meme%20feature%20kar%20de%20😂🔥" class="btn gg-btn-primary btn-lg" target="_blank">
+                <i class="fab fa-whatsapp me-2"></i> Submit Your Meme
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer class="gg-footer">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-lg-4">
+                <div class="footer-brand"><span class="logo-text">GONDIA<span class="accent">GANG</span></span> 🔥</div>
+                <p class="footer-desc">Gondia's #1 local content creator community.</p>
+                <div class="footer-socials">
+                    <a href="#" class="footer-social"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="footer-social"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-6">
+                <h6 class="footer-heading">Pages</h6>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="content.html">Content</a></li>
+                    <li><a href="collab.html">Collaborate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <h6 class="footer-heading">Contact</h6>
+                <div class="footer-contact-info">
+                    <p><i class="fas fa-map-marker-alt" style="color:var(--saffron)"></i> Gondia, Maharashtra 441601</p>
+                    <p><i class="fab fa-whatsapp" style="color:#25d366"></i> +91 XXXXX XXXXX</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 <span class="accent">Gondia Gang</span>. All Rights Reserved. Made with 🔥 in Gondia.</p>
+            <a href="#header" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
+
+<a href="#" class="dark-toggle" title="Toggle theme"><i class="fas fa-moon"></i></a>
+
+<style>
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.content-item {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.content-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.content-thumb {
+    position: relative;
+    height: 280px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.ct-1 { background: linear-gradient(135deg, #FF6B00, #1a1a1a); }
+.ct-2 { background: linear-gradient(135deg, #1a1a1a, #2d1200); }
+.ct-3 { background: linear-gradient(160deg, #FF8C00, #111); }
+.ct-4 { background: linear-gradient(135deg, #111, #2d2d00); }
+.ct-5 { background: linear-gradient(135deg, #FF3D00, #1a1a1a); }
+.ct-6 { background: linear-gradient(135deg, #2d0a00, #FF6B00); }
+
+.content-type-badge {
+    position: absolute;
+    top: 12px; left: 12px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    font-family: var(--font-heading);
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 50px;
+    border: 1px solid rgba(255,107,0,0.3);
+    z-index: 3;
+}
+
+.meme-badge { border-color: rgba(255,200,0,0.4); color: #ffd000; }
+.local-badge { border-color: rgba(0,200,100,0.4); color: #00c864; }
+.trend-badge { border-color: rgba(255,50,50,0.4); color: #ff4444; }
+
+.content-views {
+    position: absolute;
+    top: 12px; right: 12px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    font-size: 0.7rem;
+    padding: 4px 10px;
+    border-radius: 50px;
+    z-index: 3;
+}
+
+.content-play {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    background: rgba(255,107,0,0.85);
+    display: flex; align-items: center; justify-content: center;
+    color: white;
+    font-size: 1rem;
+    transition: all 0.3s;
+    z-index: 3;
+}
+
+.content-thumb:hover .content-play {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.content-overlay {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 12px 14px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    z-index: 2;
+}
+
+.content-overlay p {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.content-stats {
+    display: flex;
+    gap: 12px;
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.7);
+    font-family: var(--font-heading);
+}
+
+.content-meme-text {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 90%;
+    z-index: 2;
+}
+
+.cm-top {
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 8px;
+}
+
+.cm-bottom {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: var(--saffron);
+    letter-spacing: 1px;
+    line-height: 1.3;
+}
+
+.insta-embed-placeholder {
+    background: var(--dark-2);
+    border: 2px dashed rgba(255,107,0,0.3);
+    border-radius: 16px;
+    padding: 3rem;
+    text-align: center;
+}
+
+.insta-placeholder-inner { max-width: 400px; margin: 0 auto; }
+
+@media (max-width: 768px) {
+    .content-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px) {
+    .content-grid { grid-template-columns: 1fr 1fr; }
+    .content-thumb { height: 200px; }
+}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
